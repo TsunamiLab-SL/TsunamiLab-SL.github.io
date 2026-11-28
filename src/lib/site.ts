@@ -1,7 +1,7 @@
 import type { LucideIcon } from "lucide-react";
 import { BookOpen, ChartSpline, FileText, FlaskConical, GraduationCap, House, LibraryBig, WavesHorizontal } from "lucide-react";
 
-const DEFAULT_URL = "https://ashenwijesingha.github.io/Tsunami-Simulation-for-Sri-Lanka";
+const DEFAULT_URL = "https://tsunamilab-sl.github.io";
 
 /** Public URL of the deployed site (no trailing slash). Set at build time via SITE_URL. */
 const url = (process.env.NEXT_PUBLIC_SITE_URL || DEFAULT_URL).replace(/\/+$/, "");
@@ -14,7 +14,7 @@ export const SITE = {
   description:
     "Free, open platform to simulate Indian Ocean tsunamis in your browser, learn the science in a 12-chapter course, and explore coastal impact in Sri Lanka.",
   version: "2.1.0",
-  repo: "https://github.com/AshenWijesingha/Tsunami-Simulation-for-Sri-Lanka",
+  repo: "https://github.com/TsunamiLab-SL/TsunamiLab-SL.github.io",
   author: "Ashen Wijesingha",
   url,
   origin: new URL(url).origin,

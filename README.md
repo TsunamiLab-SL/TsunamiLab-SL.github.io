@@ -89,12 +89,12 @@ Requires Node.js 20+. Live ETOPO1 bathymetry, basemaps and DEM elevations are fe
 
 `.github/workflows/deploy.yml` runs lint and the physics tests on every push and pull request. On pushes to `main` it also builds a static export and publishes it to GitHub Pages.
 
-One-time setup: in the repository's **Settings → Pages**, set **Source** to **GitHub Actions**. The site is then served at `https://<owner>.github.io/<repo>/`. The workflow reads the base path from the Pages settings, so a custom domain works without changes.
+One-time setup: in the repository's **Settings → Pages**, set **Source** to **GitHub Actions**. This is the TsunamiLab-SL organization site, so it is served from the domain root at `https://tsunamilab-sl.github.io/` with an empty base path. A custom domain is also served from the root and works without changes.
 
 To build the static site locally:
 
 ```bash
-STATIC_EXPORT=1 BASE_PATH=/Tsunami-Simulation-for-Sri-Lanka npm run build   # writes out/
+STATIC_EXPORT=1 SITE_URL=https://tsunamilab-sl.github.io npm run build   # writes out/
 ```
 
 The static export turns off Cache Components (partial prerendering needs a Node server). Every page is static and the model runs in the browser, so nothing is lost. `npm run build` without `STATIC_EXPORT` still produces a normal Next.js server build.

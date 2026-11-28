@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 /**
  * STATIC_EXPORT=1 builds a fully static site into `out/` (used for GitHub Pages).
- * BASE_PATH sets the sub-path the site is served from, e.g. "/Tsunami-Simulation-for-Sri-Lanka".
+ * BASE_PATH sets the sub-path the site is served from, e.g. "/my-project" (empty for the organization site, served from the root).
  */
 const staticExport = process.env.STATIC_EXPORT === "1";
 const basePath = process.env.BASE_PATH ?? "";
